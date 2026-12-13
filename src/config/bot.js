@@ -23,9 +23,9 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: "Building Detex Scanner", // required by Discord API, not shown in the client
-        state: "Building Detex Scanner",     // this is what people actually see
-        type: 0,               // Custom
+        name: "Custom Status", // required by Discord API, not shown in the client
+        state: "Detex Scanner",     // this is what people actually see
+        type: 1,               // Custom
       },
     ],
   },
